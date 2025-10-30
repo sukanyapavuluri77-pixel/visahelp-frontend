@@ -1,0 +1,16 @@
+<div class="chat-card">
+  <div class="controls">
+    <label>Application ID: <input [(ngModel)]="applicantId" placeholder="optional"/></label>
+  </div>
+  <div class="messages">
+    <div *ngFor="let m of messages" class="msg" [ngClass]="m.role">
+      <strong *ngIf="m.role==='user'">You:</strong>
+      <strong *ngIf="m.role==='bot'">VisaHelp:</strong>
+      <div class="text">{{m.text}}</div>
+    </div>
+  </div>
+  <div class="input">
+    <input [(ngModel)]="input" placeholder="Ask about visa requirements, status, or say 'resend confirmation'" (keyup.enter)="send()" />
+    <button (click)="send()">Send</button>
+  </div>
+</div>

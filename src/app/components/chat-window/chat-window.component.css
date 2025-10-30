@@ -1,0 +1,7 @@
+.chat-card{ border:1px solid #ddd; padding:12px; border-radius:8px }
+.messages{ max-height:400px; overflow:auto; margin-bottom:8px }
+.msg{ padding:8px; margin:6px 0; border-radius:6px }
+.user{ background:#e3f2fd; text-align:right }
+.bot{ background:#f1f8e9 }
+.input{ display:flex; gap:8px }
+.input input{ flex:1; padding:8px }
